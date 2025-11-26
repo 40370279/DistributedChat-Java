@@ -1,0 +1,21 @@
+# macOS cruft
+.DS_Store
+
+# Java compiled classes
+*.class
+
+# Build / output directories
+bin/
+out/
+src/out/
+
+# Logs and temporary data
+*.log
+data/
+src/data/
+
+# Shell scripts generated in builds
+*.sh
+
+# Binary test files
+*.bin
