@@ -1,0 +1,2 @@
+CHAT|3d31c368-5c47-4086-9dfd-bbb26b4c4450|user-3d31c3|adb4e179-d025-482c-84ec-f38970c04e01|1764173444236|1|[room:main] hello
+CHAT|3d31c368-5c47-4086-9dfd-bbb26b4c4450|user-3d31c3|10f45332-bc3d-4b89-b348-217d23ba2ce6|1764173580397|2|[room:main] java -cp out chat.ChatNode 5000
